@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title description">
+  <title id="title">Residential cleaning</title>
+  <desc id="description">An original illustration of a cozy home with a freshly cleaned window, a small Christmas wreath, and cleaning tools.</desc>
+  <rect width="620" height="360" rx="20" fill="#f3eee1"/>
+  <circle cx="494" cy="79" r="43" fill="#e5c783" opacity=".75"/>
+  <path d="m83 168 183-130 183 130v150H83z" fill="#faf7ef" stroke="#b7a88e" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M61 169 266 23l207 146" fill="none" stroke="#315742" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="118" y="186" width="114" height="114" rx="4" fill="#d8e6dc" stroke="#a9906f" stroke-width="7"/>
+  <path d="M175 188v110m-54-56h108" stroke="#faf7ef" stroke-width="8"/>
+  <rect x="280" y="198" width="118" height="102" fill="#bd8265"/>
+  <path d="M306 300v-62c0-22 16-39 34-39s34 17 34 39v62" fill="#e7d4b8"/>
+  <path d="M365 160c2-29 28-47 55-40 27 7 42 39 27 63-14 23-45 30-66 15" fill="none" stroke="#6b8b68" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="428" cy="135" r="7" fill="#b75146"/><circle cx="449" cy="155" r="7" fill="#b75146"/><circle cx="420" cy="177" r="7" fill="#b75146"/>
+  <path d="M76 323h469" stroke="#b8aa91" stroke-width="6" stroke-linecap="round"/>
+  <path d="M509 230v76m-31-35h63" stroke="#8b6a4b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M482 271h55l-8 43h-39z" fill="#b75146"/>
+  <path d="M505 222c-11-23 10-31 16-11 12-24 33-10 18 9" fill="#6c8b69"/>
+  <path d="m523 52 4 11 12 1-9 8 3 12-10-7-10 7 3-12-9-8 12-1z" fill="#b75146"/>
+  <g fill="#c79b70"><circle cx="151" cy="75" r="5"/><circle cx="183" cy="97" r="4"/><circle cx="115" cy="126" r="4"/></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-labelledby="title description">
+  <title id="title">Small commercial cleaning</title>
+  <desc id="description">An original illustration of a tidy, welcoming small office with bright windows, a desk, a plant, and subtle holiday greenery.</desc>
+  <rect width="620" height="360" rx="20" fill="#e9eee7"/>
+  <rect x="61" y="45" width="238" height="218" rx="5" fill="#fbf8ef" stroke="#b4a58c" stroke-width="8"/>
+  <rect x="76" y="60" width="208" height="188" fill="#d9e7df"/>
+  <path d="M76 194c36-41 70-41 104-9 40-47 68-43 104-5v68H76z" fill="#88a68e"/>
+  <path d="M178 61v186m-100-91h208" stroke="#fbf8ef" stroke-width="9"/>
+  <rect x="340" y="142" width="200" height="18" rx="5" fill="#9d7758"/>
+  <path d="M365 160v111m151-111v111" stroke="#84654a" stroke-width="9"/>
+  <rect x="389" y="88" width="105" height="62" rx="5" fill="#315742"/>
+  <rect x="397" y="96" width="89" height="44" rx="2" fill="#d8e6dc"/>
+  <path d="M433 150v13m-19 0h38" stroke="#9d7758" stroke-width="6" stroke-linecap="round"/>
+  <path d="M338 298h208" stroke="#ad9d82" stroke-width="7" stroke-linecap="round"/>
+  <path d="M109 311h405" stroke="#ad9d82" stroke-width="6" stroke-linecap="round"/>
+  <path d="M117 292v-64m0 14c-35-20-30-47-5-38 16 6 17 24 11 38 23-29 49-18 35-1-12 14-30 13-41 8z" fill="#537858"/>
+  <path d="M99 294h39l-5 24h-29z" fill="#bd8265"/>
+  <path d="M333 55c0 31 18 51 39 51s39-20 39-51" fill="none" stroke="#537858" stroke-width="8"/>
+  <circle cx="342" cy="76" r="6" fill="#b75146"/><circle cx="371" cy="101" r="6" fill="#b75146"/><circle cx="400" cy="77" r="6" fill="#b75146"/>
+  <path d="m453 35 4 10 11 1-8 7 2 11-9-6-9 6 3-11-9-7 11-1z" fill="#c49d5e"/>
+  <g fill="#fdf9ed" opacity=".9"><circle cx="548" cy="77" r="4"/><circle cx="578" cy="110" r="3"/><circle cx="326" cy="228" r="3"/></g>
+</svg>

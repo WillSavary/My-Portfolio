@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" role="img" aria-labelledby="title description">
+  <title id="title">A clean, cozy home for Christmas</title>
+  <desc id="description">An original illustration of a tidy living room with a decorated Christmas tree, warm window light, a comfortable sofa, and wrapped gifts.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8f2e6"/><stop offset="1" stop-color="#ede7d8"/></linearGradient>
+    <linearGradient id="window" x2="0" y2="1"><stop stop-color="#dce8df"/><stop offset="1" stop-color="#a9c5b7"/></linearGradient>
+    <linearGradient id="sofa" x2="0" y2="1"><stop stop-color="#607f6d"/><stop offset="1" stop-color="#3c6353"/></linearGradient>
+    <linearGradient id="tree" x2="0" y2="1"><stop stop-color="#47775a"/><stop offset="1" stop-color="#1f4a38"/></linearGradient>
+  </defs>
+  <rect width="960" height="650" fill="url(#wall)"/>
+  <path d="M0 500h960v150H0z" fill="#d9cdb7"/>
+  <path d="M0 508h960" stroke="#b9a98e" stroke-width="4"/>
+  <rect x="70" y="56" width="270" height="294" rx="3" fill="#fffaf0" stroke="#b89f7b" stroke-width="12"/>
+  <rect x="86" y="72" width="238" height="262" fill="url(#window)"/>
+  <path d="M86 236c44-40 73-43 110-12 40-48 83-47 128-7v117H86z" fill="#8ba995"/>
+  <path d="M86 278c54-36 103-24 142 6 39-39 62-41 96-20v70H86z" fill="#66896d"/>
+  <path d="M205 72v262M86 202h238" stroke="#fffaf0" stroke-width="10"/>
+  <circle cx="280" cy="115" r="27" fill="#f1c984" opacity=".8"/>
+  <path d="M48 350h315" stroke="#b75146" stroke-width="6"/>
+  <path d="M76 350v67m245-67v67" stroke="#b75146" stroke-width="6"/>
+  <path d="M570 500c-12-88-9-204 2-273h16c10 88 16 188 3 273z" fill="#574638"/>
+  <path d="M580 64 476 235h67L432 352h94l-78 102h264l-78-102h94L669 235h67L625 64z" fill="url(#tree)"/>
+  <path d="M577 185c21 10 47 10 72 0m-113 75c34 14 73 15 110 0m-151 77c50 17 105 18 158 0m-181 73c62 16 133 17 197 0" fill="none" stroke="#d8c28c" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#e4bd70" stroke="#fff1cd" stroke-width="3">
+    <circle cx="578" cy="210" r="11"/><circle cx="642" cy="258" r="10"/><circle cx="533" cy="298" r="11"/>
+    <circle cx="601" cy="330" r="10"/><circle cx="548" cy="386" r="11"/><circle cx="659" cy="392" r="10"/>
+  </g>
+  <g fill="#b75146"><circle cx="612" cy="264" r="9"/><circle cx="574" cy="354" r="9"/><circle cx="632" cy="426" r="9"/></g>
+  <path d="m585 45 9 18 20 3-14 14 3 20-18-10-18 10 4-20-15-14 21-3z" fill="#e0b865"/>
+  <ellipse cx="604" cy="515" rx="144" ry="19" fill="#a59a7d" opacity=".35"/>
+  <rect x="135" y="454" width="403" height="131" rx="28" fill="url(#sofa)"/>
+  <rect x="163" y="404" width="346" height="112" rx="30" fill="#718d79"/>
+  <path d="M147 472h375v58H147z" fill="#486d59"/>
+  <rect x="117" y="451" width="65" height="110" rx="21" fill="#587762"/>
+  <rect x="493" y="451" width="65" height="110" rx="21" fill="#587762"/>
+  <rect x="223" y="435" width="91" height="75" rx="17" fill="#c17d67" transform="rotate(-6 223 435)"/>
+  <rect x="348" y="434" width="92" height="78" rx="17" fill="#e0cba6" transform="rotate(5 348 434)"/>
+  <path d="M182 579v37m332-37v37" stroke="#624e3b" stroke-width="10"/>
+  <rect x="690" y="475" width="91" height="77" rx="5" fill="#b75146"/>
+  <path d="M735 475v77m-45-39h91" stroke="#edcf8b" stroke-width="10"/>
+  <path d="M731 473c-31-9-32-37-4-32 6 2 10 10 8 19 10-24 35-20 29-3-4 11-19 16-33 16z" fill="#e4bd70"/>
+  <rect x="792" y="496" width="76" height="57" rx="4" fill="#e2c99e"/>
+  <path d="M830 496v57m-38-29h76" stroke="#748d72" stroke-width="8"/>
+  <path d="M780 488c13-23 37-19 28-4 21-17 41-3 27 9-14 12-38 4-55-5z" fill="#b75146"/>
+  <g fill="#fff9e9" opacity=".8"><circle cx="408" cy="98" r="4"/><circle cx="444" cy="139" r="3"/><circle cx="376" cy="177" r="3"/><circle cx="818" cy="152" r="4"/><circle cx="878" cy="202" r="3"/></g>
+</svg>
