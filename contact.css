@@ -94,6 +94,9 @@
 }
 
 .contact-note a {
+    display: inline-flex;
+    min-height: 32px;
+    align-items: center;
     color: var(--color-accent);
     text-underline-offset: 3px;
 }

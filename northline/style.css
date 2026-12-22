@@ -517,3 +517,18 @@ h1 em {
         scroll-behavior: auto;
     }
 }
+
+@media (max-width: 760px) {
+    .concept-bar a,
+    .site-footer a {
+        display: inline-flex;
+        min-height: 32px;
+        align-items: center;
+    }
+
+    .site-nav a {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+    }
+}

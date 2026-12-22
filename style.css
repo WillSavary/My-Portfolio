@@ -356,6 +356,9 @@ h1 {
 }
 
 .text-link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
     color: var(--color-accent);
     font-size: 0.9rem;
     font-weight: 700;

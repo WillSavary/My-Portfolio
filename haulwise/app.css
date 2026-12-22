@@ -23,7 +23,7 @@
 }
 
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; min-height: 100vh; }
+body { margin: 0; min-height: 100vh; }
 button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; }
@@ -1359,6 +1359,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 @media (max-width: 920px) {
     .app-shell { grid-template-columns: 220px minmax(0, 1fr); }
     .main-area { padding-inline: 24px; }
+    .metric-label { max-width: calc(100% - 42px); line-height: 1.35; }
 }
 
 @media (max-width: 680px) {
@@ -1397,4 +1398,128 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
     .standalone-page { padding: 18px 14px; }
     .standalone-header { margin-bottom: 26px; }
     .standalone-header .brand { margin: 0; }
+}
+
+@media (max-width: 680px) {
+    .side-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
+        overflow: visible;
+        padding-bottom: 0;
+    }
+
+    .nav-link {
+        min-height: 44px;
+        justify-content: center;
+        gap: 5px;
+        padding-inline: 5px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .button,
+    .button--small {
+        min-height: 44px;
+        font-size: 12px;
+    }
+
+    .text-button,
+    .inline-link {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        padding-block: 6px;
+        font-size: 12px;
+    }
+
+    .notice-close,
+    .icon-button {
+        display: grid;
+        min-width: 44px;
+        min-height: 44px;
+        place-items: center;
+        padding: 0;
+    }
+
+    .form-grid input,
+    .form-grid select,
+    .account-form input,
+    .account-form select,
+    .checkout-form input {
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .form-grid label,
+    .account-form label,
+    .checkout-form label {
+        font-size: 12px;
+    }
+
+    .notice p,
+    .muted-copy,
+    .route-warning p,
+    .quick-item p,
+    .metric-foot,
+    .empty-state,
+    .form-hint {
+        font-size: 12px;
+    }
+
+    .app-footer {
+        align-items: center;
+        font-size: 11px;
+    }
+
+    .app-footer a {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+    }
+
+    .trip-detail {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 640px) {
+    .marketing-nav a,
+    .marketing-footer nav a,
+    .audience-choice a {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        font-size: 12px;
+    }
+
+    .marketing-nav a {
+        padding-inline: 8px;
+    }
+
+    .marketing-header .button {
+        min-height: 44px;
+        font-size: 11px;
+    }
+
+    .marketing-hero__actions .button {
+        min-height: 48px;
+        font-size: 12px;
+    }
+
+    .marketing-lede {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .benefit-card p,
+    .audience-choice p,
+    .quickstart-card p,
+    .marketing-cta p:last-child {
+        font-size: 13px;
+    }
+
+    .hero-proof {
+        font-size: 11px;
+    }
 }
