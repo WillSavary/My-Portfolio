@@ -6,9 +6,9 @@ A standalone, responsive website for Madelynn Vaughn's residential and small com
 
 Open `index.html` in a browser. The site uses plain HTML, CSS, JavaScript, and SVG assets; no build step or installation is required.
 
-## Holiday promotion
+## Pricing
 
-The Christmas sale displays a normal clean at $20 (regularly $25) and a deep clean at $30 (regularly $50). Update the displayed sale prices when the promotion ends.
+Regular cleaning sessions are listed at $20 per hour, and deep cleaning sessions are listed at $30 per hour.
 
 ## Contact
 

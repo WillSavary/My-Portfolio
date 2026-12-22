@@ -247,7 +247,6 @@ h2 { margin-bottom: 0; font-size: clamp(43px, 5vw, 63px); line-height: 1.1; }
 .normal-card { background: var(--paper); border-color: var(--line); }
 .deep-card { background: #f5e9e6; border-color: #ead3cf; }
 .card-icon { color: var(--red); }
-.old-price { color: var(--muted); font: 500 17px var(--serif); text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 1.5px; }
 .price { color: var(--burgundy); }
 .price-unit { margin-left: 1px; }
 .pricing-note { line-height: 1.7; }
